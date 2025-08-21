@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white flex flex-col items-center justify-center min-h-screen px-4">
+
+  <!-- Back Button -->
+  <div class="absolute top-5 left-5">
+    <button class="text-3xl">
+      <span class="inline-block rotate-180"><a href="index.html">➔</a> </span>
+    </button>
+  </div>
+
+  <!-- Title -->
+  <h1 class="text-5xl font-extrabold mb-8">REGISTER</h1>
+
+  <!-- Input Fields -->
+  <form class="space-y-4">
+      <input type="text" placeholder="Email/No-Telp"
+             class="w-full px-4 py-3 rounded-md bg-gray-300 placeholder-gray-600 shadow-sm border-b-4 border-green-600 focus:outline-none" />
+
+      <input type="password" placeholder="password"
+             class="w-full px-4 py-3 rounded-md bg-gray-300 placeholder-gray-600 shadow-sm border-b-4 border-green-600 focus:outline-none" />
+
+      <input type="text" placeholder="DD/MM/YYYY"
+             class="w-full px-4 py-3 rounded-md bg-gray-300 placeholder-gray-600 shadow-sm border-b-4 border-green-600 focus:outline-none" />
+  </form>
+
+    <!-- Login Button -->
+    <a href="Home.html" class="bg-black w-32 text-center mt-2 text-white px-4 py-3 rounded-md text-lg font-semibold hover:bg-gray-800 transition">
+     <button>
+      Register
+     </button>
+    </a>
+    <!-- OR Separator -->
+    <div class="text-center mt-4 italic font-semibold">or Register with</div>
+
+    <!-- Social Login -->
+    <div class="flex justify-center space-x-6 mt-2">
+      <button>
+        <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" class="w-10 h-10"/>
+      </button>
+      <button>
+        <img src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="Facebook" class="w-10 h-10"/>
+      </button>
+    </div>
+  </div>
+</body>
+</html>

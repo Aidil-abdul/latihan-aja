@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keranjang</title>
+  <script defer src="keranjang.js"></script>
+  <link href="./output.css" rel="stylesheet">
+</head>
+<body class="p-8 bg-gray-100 items-center">
+  <div class="w-full max-w-md ml-5 mt-8">
+   <a href="Home.html"> 
+    <button class="text-black text-2xl mb-4">
+      <span class="inline-block border border-black rounded-full p-1">&#8592;</span>
+    </button>
+   </a> 
+  </div>
+
+  <h1 class="text-2xl font-bold mb-4 ml-135 ">Keranjang Belanja</h1>
+  <div id="cart-items" class="space-y-4"></div>
+  <div class="mt-6">
+    <button onclick="checkout()"
+      class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 ml-150">
+      Checkout
+    </button>
+  </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white flex flex-col items-center justify-center min-h-screen px-4">
+
+  <!-- Back Button -->
+  <div class="absolute top-5 left-5">
+    <button class="text-3xl">
+      <span class="inline-block rotate-180"><a href="index.html">➔</span>
+    </button>
+  </div>
+
+  <!-- Title -->
+  <h1 class="text-5xl font-extrabold mb-8">LOGIN</h1>
+
+  <!-- Input Fields -->
+  <div class="w-full max-w-md space-y-4">
+    <input
+      type="text"
+      placeholder="Email/No-Telp"
+      class="w-full p-4 rounded-md shadow-sm border border-gray-300 placeholder-italic placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-green-500"
+    />
+    <div class="relative">
+      <input
+        type="password"
+        placeholder="password"
+        class="w-full p-4 rounded-md shadow-sm border border-gray-300 placeholder-italic placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-green-500"
+      />
+      <a href="#" class="text-sm italic text-gray-400 mt-13">Lupa Password?</a>
+    </div>
+
+    <!-- Login Button -->
+    <a href="Home.html">
+     <button class="w-full bg-black text-white py-2 rounded-md text-lg font-semibold hover:bg-gray-800 transition">
+      Login
+     </button>
+    </a>
+    <!-- OR Separator -->
+    <div class="text-center mt-4 italic font-semibold">or Login with</div>
+
+    <!-- Social Login -->
+    <div class="flex justify-center space-x-6 mt-2">
+      <button>
+        <img src="https://www.svgrepo.com/show/475656/google-color.svg" alt="Google" class="w-10 h-10"/>
+      </button>
+      <button>
+        <img src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="Facebook" class="w-10 h-10"/>
+      </button>
+    </div>
+  </div>
+</body>
+</html>
